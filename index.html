@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffe600">
+  <title>PlusClub — Démonstration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="panel" aria-labelledby="heading">
+      <div class="brand-mark" aria-hidden="true"><span>+</span></div>
+      <p class="eyebrow">ESPACE DE DÉMONSTRATION</p>
+      <h1 id="heading">Vérification sécurisée</h1>
+      <p class="intro">Découvrez un exemple de parcours en trois étapes.</p>
+
+      <div class="offer">🎁 Démonstration interactive — sans compte ni données personnelles</div>
+
+      <div class="progress" aria-label="Progression">
+        <span class="progress-bar" id="progressBar"></span>
+        <span class="dot active" data-dot="0"></span>
+        <span class="dot" data-dot="1"></span>
+        <span class="dot" data-dot="2"></span>
+      </div>
+
+      <div class="step" data-step="0">
+        <p class="step-label">ÉTAPE 1 — BIENVENUE</p>
+        <h2>Bienvenue !</h2>
+        <p class="body-copy">Cette page est une maquette destinée à montrer le fonctionnement d'un formulaire moderne. Elle ne se connecte à aucun service externe.</p>
+        <div class="info-card"><strong>À savoir</strong><br>Ne saisis jamais ton mot de passe ou un code reçu par SMS sur une page dont tu ne connais pas l'origine.</div>
+      </div>
+
+      <div class="step hidden" data-step="1">
+        <p class="step-label">ÉTAPE 2 — PERSONNALISATION</p>
+        <h2>Personnalise l'aperçu</h2>
+        <label for="nickname">Choisis un pseudo fictif</label>
+        <input id="nickname" type="text" maxlength="18" placeholder="Ex. AlexDemo" autocomplete="off">
+        <label for="theme">Choisis une couleur</label>
+        <select id="theme">
+          <option value="yellow">Jaune soleil</option>
+          <option value="blue">Bleu océan</option>
+          <option value="purple">Violet doux</option>
+        </select>
+        <p class="hint">Ces choix restent uniquement dans cette page : rien n'est envoyé ni enregistré.</p>
+      </div>
+
+      <div class="step hidden" data-step="2">
+        <p class="step-label">ÉTAPE 3 — TERMINÉ</p>
+        <h2>Démo terminée !</h2>
+        <p class="body-copy" id="finalMessage">Tu as parcouru les trois étapes.</p>
+        <div class="info-card success">✓ Aucun compte connecté et aucune donnée personnelle transmise.</div>
+      </div>
+
+      <div class="actions">
+        <button class="secondary" id="backBtn" type="button" disabled>← Retour</button>
+        <button class="primary" id="nextBtn" type="button">Continuer →</button>
+      </div>
+      <p class="disclaimer">Maquette indépendante à but pédagogique. Non affiliée à Snapchat ou à une autre plateforme.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
